@@ -1,1 +1,1 @@
-Welcome to the Swag Clan wiki, here you can learn about the individual features of Swag Clan and how to use them effectively.
+Welcome to the Swag Clan wiki, here you can learn about the individual features of Swag Clan and how to use them effectively... at some point.
