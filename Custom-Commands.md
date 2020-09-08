@@ -1,1 +1,0 @@
-![An example of a custom command](https://i.imgur.com/1tAejpR.png)
